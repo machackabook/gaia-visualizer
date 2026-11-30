@@ -11,11 +11,11 @@ Operating sits in the middle. Team Enhance hops one repo per run. Equalizer form
 - Language: JavaScript
 - Numeral: `137451921129154222`
 - Team: Enhance / Continuity Engine / Hamiltonian pipe / sSoS Operating
-- Stage: **1436** — 2026-11-30T19:11Z (phi advancement + adaptive lerp + vector reuse from connecting chat paste of update(t))
+- Stage: **1437** — 2026-11-30T20:16Z (helix/spiral fifth state + phi advancement + adaptive lerp + vector reuse from connecting chat paste of update(t))
 - Compounding tier: **T5 / 99%**
-- This hop: STAGE-1436 live integrate enhancements from connecting update(t). Kernel re-confirmed. cascade.yml left intact. All prior holds intact. Next stages compiled. No secrets written. No device rooted.
-- Prior local: hop 1435 @ 2026-11-30T18:13Z parallel pin + adaptive lerp from connecting chat paste of update(t). Honored.
-- Mesh prior: Cryptic STAGE-444. hamiltonian-incursion 1422. Honored.
+- This hop: STAGE-1437 optional helix/spiral geometry case as fifth state. Kernel re-confirmed. cascade.yml left intact. All prior holds intact. Next stages compiled. No secrets written. No device rooted.
+- Prior local: hop 1436 @ 2026-11-30T19:11Z live integrate enhancements from connecting update(t). Honored.
+- Mesh prior: Cryptic STAGE-444. hamiltonian-incursion 1423. Honored.
 - Next in operator waterfall: continuity-ledger-cycle
 - Cascade: `.github/workflows/cascade.yml` left intact (cron `53 * * * *`, `contents: read`, lint-docs requires README, SECURITY.md, stamp, numeral, no obvious secret files). Not rewritten this hop.
 - Drive mesh: GitHub remains the versioned singularity. Cloud index is Drive folder `CONTINUUM-ENCLAVE-137451921129154222` (id `1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU`). Mention only. Do not upload binaries from this hop.
@@ -51,18 +51,18 @@ Declared operator rotation. One repo, then stop.
 2. Cryptic-Heartbeat — hop closed. Honored. Not re-touched.
 3. The-Hive — hop 1363-parallel. Honored. Not re-touched.
 4. continuity-ledger-cycle — next
-5. hamiltonian-incursion — hop 1422. Honored.
-6. gaia-visualizer — **1436 this hop**
+5. hamiltonian-incursion — hop 1423. Honored.
+6. gaia-visualizer — **1437 this hop**
 7. living-bibliography-continuity-engine — hop 1283 closed. Honored. Not re-touched.
 8. The-New-S.O.S — STAGE-41. Honored.
 
-## Waterfall receipt (hop 1436)
+## Waterfall receipt (hop 1437)
 
-- utc: 2026-11-30T19:11Z
-- cdt: 2026-11-30 13:11 CST
-- prior local: hop 1435 @ 2026-11-30T18:13Z. Honored.
-- mesh prior: Cryptic STAGE-444. hamiltonian-incursion 1422. Honored.
-- this hop: STAGE-1436 phi advancement + adaptive lerp + vector reuse from connecting chat paste of update(t). Kernel re-confirmed. cascade.yml left intact. Next stages compiled.
+- utc: 2026-11-30T20:16Z
+- cdt: 2026-11-30 14:16 CST
+- prior local: hop 1436 @ 2026-11-30T19:11Z. Honored.
+- mesh prior: Cryptic STAGE-444. hamiltonian-incursion 1423. Honored.
+- this hop: STAGE-1437 helix/spiral fifth state + phi advancement + adaptive lerp + vector reuse from connecting chat paste of update(t). Kernel re-confirmed. cascade.yml left intact. Next stages compiled.
 - cascade: `.github/workflows/cascade.yml` left intact
 - cloud index mention only: CONTINUUM-ENCLAVE-137451921129154222 (id 1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU); no binaries uploaded
 - next: continuity-ledger-cycle
