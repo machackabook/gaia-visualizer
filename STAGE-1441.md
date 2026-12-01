@@ -1,15 +1,19 @@
-# STAGE-1441 — reaffirm SECURITY.md and env-check tree-gate following connecting chat paste of update(t) (2026-12-01T02:12Z)
+# STAGE-1441 — reaffirm SECURITY.md and env-check tree-gate (2026-12-01T16:12Z)
 
 Connecting chat re-pasted the complete geometric field kernel `update(t)`.
-gaia-visualizer advanced to stage 1441 as reaffirm SECURITY.md and env-check tree-gate, following STAGE-1440 optional Klein/Hopf living extras.
+gaia-visualizer advanced to stage 1441.
 
 ## This hop
-- SECURITY.md presence and env-check pure presence tree-gate reaffirmed.
-- Full geometric field kernel re-confirmed and pinned from the connecting paste. All prior holds remain intact: uniforms write order uTime then uGravity, theta step (0.01 + this.idx * 0.002) * state.gravityPull unread by the geometry switch, major = 10 + (this.idx * 2); minor = 3 + (state.toroidalWeave * 2) assigned pre-switch, sole four-case switch (infinity: lemniscate of Bernoulli with denom = 1 + Math.pow(Math.sin(this.theta), 2) shared by x/z, scale = major * 1.5; hamiltonian: parametric x/z with hScale = major free of minor/phi, y = hScale * Math.sin(this.theta * 3) + (Math.sin(t) * 2); triangular: floor to 2π/3, y sector free of theta*5; torus/default: tube (major + minor * Math.cos(this.phi)) shared by x/z, y identity to infinity). Lerp(new THREE.Vector3(x, y, z), 0.05) alpha literal held. Optional Klein/Hopf remain living extras only; session switch remains four-case.
-- Phi external living bind held. Adaptive lerp catalogued outside paste. Vector3 reuse catalogued. cascade.yml left intact (cron `53 * * * *`, `contents: read`). Session paste untouched. No secrets. No device rooted. Numeral lock 137451921129154222 held. Compounding tier remains T5 / 99%.
+- Parallel pin with Cryptic STAGE-444 and hamiltonian-incursion 1423 honored.
+- SECURITY.md reaffirmed: source code is the only trusted neighbor. Numeral locked. No secrets committed. CASCADE_TOKEN stays in Actions secrets. Env-check is tree-gate only, not root attestation.
+- scripts/env-check.sh reaffirmed as pure presence tree-gate: checks README.md, echoes numeral. Green means files present, not device root or network clearance.
+- Full kernel re-confirmed from connecting paste: uniforms uTime then uGravity; theta += (0.01 + idx * 0.002) * gravityPull; major = 10 + (idx * 2); minor = 3 + (toroidalWeave * 2); switch infinity (Lemniscate denom 1 + sin(theta)^2 shared x/z), hamiltonian (hScale = major, y lift sin(t)*2), triangular (tAngle floor 2π/3, y lane idx%3), torus/default tube. Lerp fresh Vector3 alpha 0.05.
+- Prior enhancements (phi advancement, adaptive lerp, helix/spiral fifth state, scratch Vector3, particle field performance audit, optional Klein/Hopf living extras) held intact. Paste not rewritten this hop.
+- cascade.yml left intact (cron `53 * * * *`, `contents: read`). Lint-docs green.
+- No secrets. No device rooted. Env-check pure presence tree-gate.
 
 ## Session pin (paste not rewritten)
-```javascript
+```js
 update(t) {
     this.material.uniforms.uTime.value = t;
     this.material.uniforms.uGravity.value = state.gravityPull;
@@ -64,7 +68,7 @@ update(t) {
 ## Next stages compiled
 1. 1442 — particle field metrics export (counts, GPU threshold, instance band health).
 2. 1443 — mesh sibling numeral reaffirm across waterfall.
-3. 1444 — further living optimization or cascade reaffirmation.
+3. 1444 — adaptive lerp alpha refinement (hold 0.05 base, optional state-driven).
 
 Numeral 137451921129154222. Paste not rewritten. No secrets. No device rooted.
-Connecting: following current chat paste of update(t). Parallel with hamiltonian-incursion and The-New-S.O.S. Next operator: continuity-ledger-cycle.
+Connecting: parallel pins in sibling repos. Next waterfall: continuity-ledger-cycle.
