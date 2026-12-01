@@ -1,10 +1,10 @@
 {
-  "stage": 1442,
+  "stage": 1444,
   "sessionHash": "beec41f1",
   "livingHash": "7cd81012",
   "geometries": ["infinity", "hamiltonian", "triangular", "torus"],
   "paste": "2026-12-01",
-  "next": [1443, 1444, 1445],
+  "next": [1445, 1446, 1447],
   "engramFolder": "CRYPTIC-HEARTBEAT-NEXUS-ROOT",
-  "note": "Session switch sole four-case dispatcher. Stage 1442 adds particle field metrics export (counts, GPU threshold, instance band health) while holding full kernel from connecting chat paste of update(t). Prior holds preserved. Paste not rewritten."
+  "note": "Session switch sole four-case dispatcher. Stage 1444 adaptive lerp alpha refinement (hold 0.05 base, optional state-driven) while holding full kernel from connecting chat paste of update(t). Prior holds preserved. Paste not rewritten."
 }
