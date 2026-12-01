@@ -11,10 +11,10 @@ Operating sits in the middle. Team Enhance hops one repo per run. Equalizer form
 - Language: JavaScript
 - Numeral: `137451921129154222`
 - Team: Enhance / Continuity Engine / Hamiltonian pipe / sSoS Operating
-- Stage: **1442** — 2026-12-01T19:15Z (particle field metrics export: counts, GPU threshold, instance band health; session switch remains four-case from connecting chat paste of update(t))
+- Stage: **1444** — 2026-12-01T20:11Z (adaptive lerp alpha refinement: hold 0.05 base, optional state-driven; session switch remains four-case from connecting chat paste of update(t))
 - Compounding tier: **T5 / 99%**
-- This hop: STAGE-1442 particle field metrics export. Kernel re-confirmed from connecting paste. Prior holds (helix, phi, adaptive lerp, performance audit, Klein/Hopf extras, SECURITY.md / env-check) intact. cascade.yml left intact. Next stages compiled. No secrets written. No device rooted.
-- Prior local: hop 1441 @ 2026-12-01T16:12Z reaffirm SECURITY.md and env-check tree-gate. Honored.
+- This hop: STAGE-1444 adaptive lerp alpha refinement. Kernel re-confirmed from connecting paste. Prior holds (numeral reaffirm, metrics export, helix, phi, performance audit, Klein/Hopf extras, SECURITY.md / env-check) intact. cascade.yml left intact. Next stages compiled. No secrets written. No device rooted.
+- Prior local: hop 1443 @ 2026-12-01T02:14Z mesh sibling numeral reaffirm. Honored.
 - Mesh prior: Cryptic STAGE-444. hamiltonian-incursion 1423. Honored.
 - Next in operator waterfall: continuity-ledger-cycle
 - Cascade: `.github/workflows/cascade.yml` left intact (cron `53 * * * *`, `contents: read`, lint-docs requires README, SECURITY.md, stamp, numeral, no obvious secret files). Not rewritten this hop.
@@ -52,17 +52,17 @@ Declared operator rotation. One repo, then stop.
 3. The-Hive — hop 1363-parallel. Honored. Not re-touched.
 4. continuity-ledger-cycle — next
 5. hamiltonian-incursion — hop 1423. Honored.
-6. gaia-visualizer — **1442 this hop**
+6. gaia-visualizer — **1444 this hop**
 7. living-bibliography-continuity-engine — hop 1283 closed. Honored. Not re-touched.
 8. The-New-S.O.S — STAGE-41. Honored.
 
-## Waterfall receipt (hop 1442)
+## Waterfall receipt (hop 1444)
 
-- utc: 2026-12-01T19:15Z
-- cdt: 2026-12-01 13:15 CST
-- prior local: hop 1441 @ 2026-12-01T16:12Z. Honored.
+- utc: 2026-12-01T20:11Z
+- cdt: 2026-12-01 14:11 CST
+- prior local: hop 1443 @ 2026-12-01T02:14Z. Honored.
 - mesh prior: Cryptic STAGE-444. hamiltonian-incursion 1423. Honored.
-- this hop: STAGE-1442 particle field metrics export (counts, GPU threshold, instance band health). Kernel re-confirmed. cascade.yml left intact. Next stages compiled.
+- this hop: STAGE-1444 adaptive lerp alpha refinement (hold 0.05 base, optional state-driven). Kernel re-confirmed. cascade.yml left intact. Next stages compiled.
 - cascade: `.github/workflows/cascade.yml` left intact
 - cloud index mention only: CONTINUUM-ENCLAVE-137451921129154222 (id 1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU); no binaries uploaded
 - next: continuity-ledger-cycle
