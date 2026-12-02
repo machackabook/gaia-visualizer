@@ -11,11 +11,11 @@ Operating sits in the middle. Team Enhance hops one repo per run. Equalizer form
 - Language: JavaScript
 - Numeral: `137451921129154222`
 - Team: Enhance / Continuity Engine / Hamiltonian pipe / sSoS Operating
-- Stage: **1450** — 2026-12-02T16:17Z (optional helix/spiral fifth geometric state living switch only. Session paste remains four-case. Kernel re-confirmed from connecting chat paste of update(t). Mesh numeral reaffirmed.)
+- Stage: **1451** — 2026-12-02T17:45Z (particle field performance audit refresh. Kernel re-confirmed from connecting chat paste of update(t). Session paste remains four-case. Mesh numeral reaffirmed.)
 - Compounding tier: **T5 / 99%**
-- This hop: STAGE-1450 optional helix/spiral fifth state (living path only). Session paste remains strictly four-case. Kernel re-confirmed from connecting paste. Prior holds (cascade.yml integrity, Klein/Hopf extras, adaptive lerp, numeral reaffirm, metrics, phi, performance audit, SECURITY.md / env-check) intact. cascade.yml left intact. Next stages compiled. No secrets written. No device rooted.
-- Prior local: hop 1449 @ 2026-12-02T03:09Z mesh sibling numeral reaffirm. Honored.
-- Mesh prior: hamiltonian-incursion STAGE-1428. Honored.
+- This hop: STAGE-1451 particle field performance audit refresh. Session paste remains strictly four-case. Kernel re-confirmed from connecting paste. Prior holds (cascade.yml integrity, Klein/Hopf extras, adaptive lerp, numeral reaffirm, metrics, phi, helix living, SECURITY.md / env-check) intact. cascade.yml left intact. Next stages compiled. No secrets written. No device rooted.
+- Prior local: hop 1450 @ 2026-12-02T16:17Z optional helix/spiral living. Honored.
+- Mesh prior: hamiltonian-incursion STAGE-1429. Honored.
 - Next in operator waterfall: continuity-ledger-cycle
 - Cascade: `.github/workflows/cascade.yml` left intact (cron `53 * * * *`, `contents: read`, lint-docs requires README, SECURITY.md, stamp, numeral, no obvious secret files). Not rewritten this hop.
 - Drive mesh: GitHub remains the versioned singularity. Cloud index is Drive folder `CONTINUUM-ENCLAVE-137451921129154222` (id `1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU`). Mention only. Do not upload binaries from this hop.
@@ -51,18 +51,18 @@ Declared operator rotation. One repo, then stop.
 2. Cryptic-Heartbeat — hop closed. Honored. Not re-touched.
 3. The-Hive — hop 1363-parallel. Honored. Not re-touched.
 4. continuity-ledger-cycle — next
-5. hamiltonian-incursion — hop 1428. Honored.
-6. gaia-visualizer — **1450 this hop**
+5. hamiltonian-incursion — hop 1429. Honored.
+6. gaia-visualizer — **1451 this hop**
 7. living-bibliography-continuity-engine — hop 1283 closed. Honored. Not re-touched.
 8. The-New-S.O.S — STAGE-41. Honored.
 
-## Waterfall receipt (hop 1450)
+## Waterfall receipt (hop 1451)
 
-- utc: 2026-12-02T16:17Z
-- cdt: 2026-12-02 10:17 CST
-- prior local: hop 1449 @ 2026-12-02T03:09Z. Honored.
-- mesh prior: hamiltonian-incursion STAGE-1428. Honored.
-- this hop: STAGE-1450 optional helix/spiral fifth geometric state (living switch only). Session paste four-case intact. Kernel re-confirmed. cascade.yml left intact. Next stages compiled.
+- utc: 2026-12-02T17:45Z
+- cdt: 2026-12-02 11:45 CST
+- prior local: hop 1450 @ 2026-12-02T16:17Z. Honored.
+- mesh prior: hamiltonian-incursion STAGE-1429. Honored.
+- this hop: STAGE-1451 particle field performance audit refresh. Session paste four-case intact. Kernel re-confirmed. cascade.yml left intact. Next stages compiled.
 - cascade: `.github/workflows/cascade.yml` left intact
 - cloud index mention only: CONTINUUM-ENCLAVE-137451921129154222 (id 1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU); no binaries uploaded
 - next: continuity-ledger-cycle
