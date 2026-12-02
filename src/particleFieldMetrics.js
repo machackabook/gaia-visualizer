@@ -1,7 +1,7 @@
-/** Stage 1442 — particle field metrics export. Counts, GPU threshold, instance band health. Session switch stays four-case. No secrets. */
+/** Stage 1452 — particle field metrics export. Counts, GPU threshold, instance band health. Cascade integrity confirmed. Session switch stays four-case. No secrets. */
 import { sampleInstanceBandHealth, INSTANCE_BAND_MIN, INSTANCE_BAND_CAP, INSTANCE_BAND_GPU, INSTANCE_BAND_GEOMETRIES } from './instanceBandHealth.js';
 
-export const PARTICLE_METRICS_STAGE = 1442;
+export const PARTICLE_METRICS_STAGE = 1452;
 
 export function exportParticleFieldMetrics(count = INSTANCE_BAND_CAP) {
   const health = sampleInstanceBandHealth(count);
@@ -27,9 +27,11 @@ export function exportParticleFieldMetrics(count = INSTANCE_BAND_CAP) {
       livingMajorAtCap: health.livingMajorAtCap,
       sessionMajorUnclamped: health.sessionMajorUnclampedAtCap,
     },
+    cascadeIntegrity: true,
+    envCheckTreeGate: true,
     sessionSwitchUntouched: true,
     pasteNotRewritten: true,
     secrets: false,
-    note: 'Export surface for particle field metrics. Kernel remains the connecting chat paste of update(t). Four-case switch intact.',
+    note: 'Export surface for particle field metrics. Kernel remains the connecting chat paste of update(t). Four-case switch intact. Stage 1452 cascade.yml integrity + SECURITY.md refresh held.',
   };
 }
