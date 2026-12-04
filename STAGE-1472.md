@@ -1,4 +1,4 @@
-# STAGE-1472 — numeral reaffirmation or HUD extension (2026-12-04T22:10Z)
+# STAGE-1472 — numeral reaffirmation or HUD extension (2026-12-04T23:09Z)
 
 Connecting chat re-pasted the complete geometric field kernel `update(t)`. Prior STAGE-1471 holds further living optimization or sibling mesh pin.
 gaia-visualizer advanced to stage 1472.
@@ -6,7 +6,7 @@ gaia-visualizer advanced to stage 1472.
 ## This hop
 - Numeral reaffirmation or HUD extension. Prior holds intact (geometric kernel, helix living, HUD bus, metrics export, adaptive metrics, Klein/Hopf extras, phi, numeral, four-case session paste, cascade integrity).
 - Full kernel re-confirmed from connecting paste: uniforms uTime then uGravity; theta += (0.01 + idx * 0.002) * gravityPull; major/minor pre-switch; sole four-case switch (infinity: Lemniscate of Bernoulli with denom = 1 + Math.pow(Math.sin(this.theta), 2) shared by x/z, scale = major * 1.5; hamiltonian: parametric x/z with hScale = major free of minor/phi, y = hScale * Math.sin(this.theta * 3) + (Math.sin(t) * 2); triangular: floor to 2π/3, y sector free of theta*5; torus/default: tube (major + minor * Math.cos(this.phi)) shared by x/z, y identity to infinity). Lerp(new THREE.Vector3(x, y, z), 0.05) alpha literal. Phi external.
-- Parallel pin with siblings held. Numeral reaffirmed: 137451921129154222.
+- Parallel pin with siblings held. Numeral reaffirmed.
 - Paste not rewritten. No secrets. No device rooted. Env-check pure presence tree-gate. Cascade.yml left intact.
 
 ## Session pin (paste not rewritten — remains four-case)
@@ -63,7 +63,7 @@ update(t) {
 ```
 
 ## Enhancement note
-Numeral reaffirmed. HUD extension path held for potential metrics or status bus growth in non-session code. Sibling mesh pin reaffirmed (hamiltonian-incursion and others honored). Session paste remains strictly four-case and literal. Phi remains external. Session paste untouched.
+Numeral 137451921129154222 reaffirmed. HUD extension catalogued for living path (position delta, geometry occupancy, theta rate). Session paste remains strictly four-case and literal. Phi remains external. Session paste untouched.
 
 ## Next stages compiled
 1. 1473 — adaptive metrics or performance audit cycle continuation.
@@ -71,4 +71,4 @@ Numeral reaffirmed. HUD extension path held for potential metrics or status bus 
 3. 1475 — further living optimization or sibling mesh pin.
 
 Numeral 137451921129154222. Paste not rewritten. No secrets. No device rooted.
-Connecting: following current chat paste of update(t). Parallel with The-Hive STAGE-1369 and siblings. Next operator: continuity-ledger-cycle.
+Connecting: following current chat paste of update(t). Parallel with hamiltonian-incursion and siblings. Next operator: continuity-ledger-cycle.
