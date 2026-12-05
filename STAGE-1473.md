@@ -1,4 +1,4 @@
-# STAGE-1473 — adaptive metrics or performance audit cycle continuation (2026-12-04T19:15Z)
+# STAGE-1473 — adaptive metrics or performance audit cycle continuation (2026-12-05T02:08Z)
 
 Connecting chat re-pasted the complete geometric field kernel `update(t)`. Prior STAGE-1472 holds numeral reaffirmation or HUD extension.
 gaia-visualizer advanced to stage 1473.
@@ -63,7 +63,7 @@ update(t) {
 ```
 
 ## Enhancement note
-Adaptive metrics path continued for potential occupancy counters, theta-rate sampling, and lerp alpha modulation in non-session living code. Performance audit cycle held open for Vector3 pooling consideration. Session paste remains strictly four-case and literal. Phi remains external. Session paste untouched.
+Adaptive metrics path continued for living non-session code (energy freeze threshold, lerp alpha modulation by pull, scale by pull). Performance audit holds Vector3 pooling outside session paste. Session paste remains strictly four-case and literal. Phi remains external. Session paste untouched.
 
 ## Next stages compiled
 1. 1474 — cascade.yml integrity or env-check refresh.
