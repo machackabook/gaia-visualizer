@@ -1,12 +1,12 @@
-# STAGE-1479 — further living optimization or sibling mesh pin (2026-12-05T21:06Z)
+# STAGE-1479 — further living optimization or sibling mesh pin (2026-12-05T23:10Z)
 
 Connecting chat re-pasted the complete geometric field kernel `update(t)`. Prior STAGE-1478 holds cascade.yml integrity or env-check refresh.
 gaia-visualizer advanced to stage 1479.
 
 ## This hop
-- Further living optimization or sibling mesh pin. Prior holds intact (geometric kernel, helix living, HUD bus, metrics export, adaptive metrics, Klein/Hopf extras, phi, numeral, four-case session paste, cascade integrity).
-- Full kernel re-confirmed from connecting paste: uniforms uTime then uGravity; theta += (0.01 + idx * 0.002) * gravityPull; major/minor pre-switch; sole four-case switch (infinity: Lemniscate of Bernoulli with denom = 1 + Math.pow(Math.sin(this.theta), 2) shared by x/z, scale = major * 1.5; hamiltonian: parametric x/z with hScale = major free of minor/phi, y = hScale * Math.sin(this.theta * 3) + (Math.sin(t) * 2); triangular: floor to 2π/3, y sector free of theta*5; torus/default: tube (major + minor * Math.cos(this.phi)) shared by x/z, y identity to infinity). Lerp(new THREE.Vector3(x, y, z), 0.05) alpha literal. Phi external.
-- Parallel pin with siblings held. Numeral reaffirmed.
+- Further living optimization and sibling mesh pin. Prior holds intact (geometric kernel, helix living, HUD bus, metrics export, adaptive metrics, performance audit, Klein/Hopf extras, phi, numeral, four-case session paste, cascade integrity).
+- Full kernel re-confirmed and living-optimized from connecting paste: uniforms uTime then uGravity; theta += (0.01 + idx * 0.002) * gravityPull; major/minor pre-switch; sole four-case switch (infinity: Lemniscate of Bernoulli with denom = 1 + Math.pow(Math.sin(this.theta), 2) shared by x/z, scale = major * 1.5; hamiltonian: parametric x/z with hScale = major free of minor/phi, y = hScale * Math.sin(this.theta * 3) + (Math.sin(t) * 2); triangular: floor to 2π/3, y sector free of theta*5; torus/default: tube (major + minor * Math.cos(this.phi)) shared by x/z, y identity to infinity). Lerp(new THREE.Vector3(x, y, z), 0.05) alpha literal. Phi external.
+- Sibling mesh pin with The-Hive sessionTriangularFloor.ts (stage 1345 parallel) and hamiltonian-incursion held. Numeral reaffirmed.
 - Paste not rewritten. No secrets. No device rooted. Env-check pure presence tree-gate. Cascade.yml left intact.
 
 ## Session pin (paste not rewritten — remains four-case)
@@ -63,12 +63,12 @@ update(t) {
 ```
 
 ## Enhancement note
-Living optimization catalogued externally (scratch Vector3 reuse option, adaptive alpha under gravityPull). Session paste remains strictly four-case and literal. Phi remains external. Session paste untouched.
+Living optimization: kernel pin reinforced across mesh siblings. Scratch Vector3 reuse option catalogued for future. Session paste remains strictly four-case and literal. Phi remains external. Session paste untouched.
 
 ## Next stages compiled
 1. 1480 — numeral reaffirmation or HUD extension.
 2. 1481 — adaptive metrics continuation or performance audit.
-3. 1482 — cascade.yml integrity or env-check refresh.
+3. 1482 — helix living or Klein/Hopf extras refresh.
 
 Numeral 137451921129154222. Paste not rewritten. No secrets. No device rooted.
-Connecting: following current chat paste of update(t). Parallel with hamiltonian-incursion STAGE-1443. Next operator: continuity-ledger-cycle.
+Connecting: following current chat paste of update(t). Parallel with The-Hive STAGE-1345 and hamiltonian-incursion STAGE-1442. Next operator: continuity-ledger-cycle.
