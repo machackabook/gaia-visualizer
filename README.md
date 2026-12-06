@@ -11,10 +11,10 @@ Operating sits in the middle. Team Enhance hops one repo per run. Equalizer form
 - Language: JavaScript
 - Numeral: `137451921129154222`
 - Team: Enhance / Continuity Engine / Hamiltonian pipe / sSoS Operating
-- Stage: **1486** — 2026-12-06T19:06Z (numeral reaffirmation or HUD extension. Kernel re-confirmed from connecting chat paste of update(t). Session paste remains four-case. Numeral reaffirmed.)
+- Stage: **1487** — 2026-12-06T20:07Z (cascade integrity refresh or env-check continuation. Kernel re-confirmed from connecting chat paste of update(t). Session paste remains four-case. Cascade integrity refreshed.)
 - Compounding tier: **T5 / 99%**
-- This hop: STAGE-1486 numeral reaffirmation or HUD extension. Session paste remains strictly four-case. Kernel re-confirmed and living-optimized from connecting paste. Prior holds (geometric kernel, helix living, HUD bus, metrics export, adaptive metrics, performance audit, Klein/Hopf extras, phi, numeral, cascade integrity, living optimization catalogued) intact. cascade.yml left intact. Next stages compiled. No secrets written. No device rooted.
-- Prior local: hop 1485 @ 2026-12-06T15:12Z waterfall advance or further unknown in geometric kernel. Honored.
+- This hop: STAGE-1487 cascade integrity refresh or env-check continuation. Session paste remains strictly four-case. Kernel re-confirmed and living-optimized from connecting paste. Prior holds (geometric kernel, helix living, HUD bus, metrics export, adaptive metrics, performance audit, Klein/Hopf extras, phi, numeral, cascade integrity, living optimization catalogued) intact. cascade.yml left intact. Next stages compiled. No secrets written. No device rooted.
+- Prior local: hop 1486 @ 2026-12-06T19:06Z numeral reaffirmation or HUD extension. Honored.
 - Mesh prior: hamiltonian-incursion STAGE-1442. Honored. Parallel: The-Hive STAGE-1345.
 - Next in operator waterfall: continuity-ledger-cycle
 - Cascade: `.github/workflows/cascade.yml` left intact (cron `53 * * * *`, `contents: read`, lint-docs requires README, SECURITY.md, stamp, numeral, no obvious secret files). Integrity re-confirmed this hop.
@@ -52,17 +52,17 @@ Declared operator rotation. One repo, then stop.
 3. The-Hive — hop 1345-parallel. Honored. Not re-touched.
 4. continuity-ledger-cycle — next
 5. hamiltonian-incursion — hop 1442. Honored.
-6. gaia-visualizer — **1486 this hop**
+6. gaia-visualizer — **1487 this hop**
 7. living-bibliography-continuity-engine — hop 1283 closed. Honored. Not re-touched.
 8. The-New-S.O.S — STAGE-42. Honored.
 
-## Waterfall receipt (hop 1486)
+## Waterfall receipt (hop 1487)
 
-- utc: 2026-12-06T19:06Z
-- cdt: 2026-12-06 13:06 CST
-- prior local: hop 1485 @ 2026-12-06T15:12Z. Honored.
+- utc: 2026-12-06T20:07Z
+- cdt: 2026-12-06 14:07 CST
+- prior local: hop 1486 @ 2026-12-06T19:06Z. Honored.
 - mesh prior: hamiltonian-incursion STAGE-1442. Honored. Parallel The-Hive STAGE-1345.
-- this hop: STAGE-1486 numeral reaffirmation or HUD extension. Session paste four-case intact. Kernel re-confirmed and living-optimized. cascade.yml left intact. Next stages compiled.
+- this hop: STAGE-1487 cascade integrity refresh or env-check continuation. Session paste four-case intact. Kernel re-confirmed and living-optimized. cascade.yml left intact. Next stages compiled.
 - cascade: `.github/workflows/cascade.yml` left intact
 - cloud index mention only: CONTINUUM-ENCLAVE-137451921129154222 (id 1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU); no binaries uploaded
 - next: continuity-ledger-cycle
