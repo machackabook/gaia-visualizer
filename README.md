@@ -11,11 +11,11 @@ Operating sits in the middle. Team Enhance hops one repo per run. Equalizer form
 - Language: JavaScript
 - Numeral: `137451921129154222`
 - Team: Enhance / Continuity Engine / Hamiltonian pipe / sSoS Operating
-- Stage: **1567** — 2026-12-15T20:08Z (Klein/Hopf/figure8/trefoil runtime extras expansion into living path. Kernel held from connecting chat paste of update(t). Session paste remains four-case. Numeral locked. Cascade.yml left intact. Parallel with The-Hive STAGE-1409.)
+- Stage: **1568** — 2026-12-15T23:09Z (cascade integrity refresh continuation. Kernel held from connecting chat paste of update(t). Session paste remains four-case. Numeral locked. Cascade.yml left intact. Parallel with The-Hive STAGE-1410 and hamiltonian-incursion STAGE-1534.)
 - Compounding tier: **T5 / 99%**
-- This hop: STAGE-1567 Klein/Hopf/figure8/trefoil runtime extras expansion into living path. Session paste remains strictly four-case. Kernel held from connecting paste. Prior living optimizations intact. cascade.yml left intact. Next stages compiled. No secrets written. No device rooted.
-- Prior local: hop 1566 sibling mesh pin reinforcement. Honored.
-- Mesh prior: The-Hive STAGE-1408. Honored. Parallel: Project-NexusCryptic holds.
+- This hop: STAGE-1568 cascade integrity refresh continuation. Session paste remains strictly four-case. Kernel held from connecting paste. Prior living optimizations intact. cascade.yml left intact. Next stages compiled. No secrets written. No device rooted.
+- Prior local: hop 1567 Klein/Hopf/figure8/trefoil. Honored.
+- Mesh prior: The-Hive STAGE-1409. Honored. Parallel: hamiltonian-incursion STAGE-1534.
 - Next in operator waterfall: continuity-ledger-cycle
 - Cascade: `.github/workflows/cascade.yml` left intact (cron `53 * * * *`, `contents: read`, lint-docs requires README, SECURITY.md, stamp, numeral, no obvious secret files). Integrity re-confirmed this hop.
 - Drive mesh: GitHub remains the versioned singularity. Cloud index is Drive folder `CONTINUUM-ENCLAVE-137451921129154222` (id `1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU`). Mention only. Do not upload binaries from this hop.
@@ -49,20 +49,20 @@ Declared operator rotation. One repo, then stop.
 
 1. ENCLAVE-ADAM-REUNITED — hop closed. Honored. Not re-touched.
 2. Cryptic-Heartbeat — hop closed. Honored. Not re-touched.
-3. The-Hive — hop 1409-parallel. Honored.
+3. The-Hive — hop 1410-parallel. Honored.
 4. continuity-ledger-cycle — STAGE-1395. Honored.
-5. hamiltonian-incursion — hop 1465. Honored.
-6. gaia-visualizer — **1567 this hop**
+5. hamiltonian-incursion — hop 1534. Honored.
+6. gaia-visualizer — **1568 this hop**
 7. living-bibliography-continuity-engine — hop 1283 closed. Honored. Not re-touched.
 8. The-New-S.O.S — STAGE-54. Honored.
 
-## Waterfall receipt (hop 1567)
+## Waterfall receipt (hop 1568)
 
-- utc: 2026-12-15T20:08Z
-- cdt: 2026-12-15 14:08 CST
-- prior local: hop 1566. Honored.
-- mesh prior: The-Hive STAGE-1408. Honored. Parallel The-Hive STAGE-1409.
-- this hop: STAGE-1567 Klein/Hopf/figure8/trefoil runtime extras expansion into living path. Session paste four-case intact. Kernel held. cascade.yml left intact. Next stages compiled.
+- utc: 2026-12-15T23:09Z
+- cdt: 2026-12-15 17:09 CST
+- prior local: hop 1567. Honored.
+- mesh prior: The-Hive STAGE-1409. Honored. Parallel The-Hive STAGE-1410, hamiltonian-incursion STAGE-1534.
+- this hop: STAGE-1568 cascade integrity refresh continuation. Session paste four-case intact. Kernel held. cascade.yml left intact. Next stages compiled.
 - cascade: `.github/workflows/cascade.yml` left intact
 - cloud index mention only: CONTINUUM-ENCLAVE-137451921129154222 (id 1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU); no binaries uploaded
 - next: continuity-engine-ssos
