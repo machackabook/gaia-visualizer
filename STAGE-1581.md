@@ -1,4 +1,4 @@
-# STAGE-1581 — living path runtime extras further refinement or performance audit (2026-12-17T03:10Z)
+# STAGE-1581 — living path runtime extras further refinement or performance audit (2026-12-17T04:07Z)
 
 Connecting chat re-pasted the complete geometric field kernel `update(t)`. Prior STAGE-1580 holds mesh sibling verification cycle continuation.
 gaia-visualizer advanced to stage 1581.
@@ -65,12 +65,12 @@ update(t) {
 ```
 
 ## Enhancement this hop
-Living path runtime extras further refined or performance audit held. Geometric kernel re-confirmed from connecting chat paste. Session paste remains strictly four-case and literal. Phi remains external. Lerp alpha remains literal 0.05. Adaptive metrics held. Numeral lock reaffirmed. No secrets. No device rooted.
+Living path runtime extras further refined. Performance audit held (lerp alpha literal 0.05, theta step held, phi external, GPU/TF auto >1024, instanceOffset band noted). Geometric kernel re-confirmed from connecting chat paste. Session paste remains strictly four-case and literal. Adaptive metrics held. Numeral lock reaffirmed. No secrets. No device rooted.
 
 ## Next stages compiled
 1. 1582 — further Klein/Hopf extras or forge integrity.
 2. 1583 — cascade reinforcement continuation or numeral lock reaffirmation.
-3. 1584 — mesh sibling verification cycle or adaptive metrics surface further.
+3. 1584 — mesh sibling verification cycle continuation.
 
 Numeral 137451921129154222. Paste not rewritten. No secrets. No device rooted.
-Connecting: following current chat paste of update(t). Parallel with ideal-enigma STAGE-005, hamiltonian-incursion STAGE-1472, The-New-S.O.S STAGE-56.
+Connecting: following current chat paste of update(t). Parallel with The-Hive STAGE-1419 and hamiltonian-incursion STAGE-1558.
