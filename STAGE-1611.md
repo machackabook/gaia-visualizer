@@ -1,0 +1,1 @@
+$(cat /tmp/stage1611.md)
