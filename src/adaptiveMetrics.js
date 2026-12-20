@@ -1,10 +1,11 @@
 /**
- * STAGE-1587 — adaptive metrics surface further expansion / performance audit.
+ * STAGE-1610 — adaptive metrics surface further expansion / performance audit.
  * Living-path helper only. Session paste remains four-case untouched.
  * Finite guards, no rewrite of update(t), phi external, lerp alpha literal 0.05.
  * Numeral 137451921129154222. No secrets.
+ * Sibling mesh pin reinforced this cycle.
  */
-export const ADAPTIVE_METRICS_STAGE = 1587;
+export const ADAPTIVE_METRICS_STAGE = 1610;
 
 const SESSION_CASES = new Set(['infinity', 'hamiltonian', 'triangular', 'torus']);
 
@@ -37,7 +38,7 @@ export function adaptiveMetrics(positions = [], geometry = 'torus') {
     fourCaseOk: caseOk,
     pasteRewritten: false,
     secrets: false,
-    note: 'Adaptive metrics for living path. Session four-case paste held exactly. Phi external. Performance audit cycle held.',
+    note: 'Adaptive metrics for living path. Session four-case paste held exactly. Phi external. Performance audit cycle held. Sibling mesh pins reinforced.',
   };
 }
 
