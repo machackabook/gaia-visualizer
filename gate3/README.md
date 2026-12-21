@@ -7,3 +7,4 @@ Independent Vite/React/Three.js source reconstruction based on `artifacts/godsgi
 Features: React 18 + Vite + Three.js orbital visualization; lucidity/warp/emissive/palette controls; read-only GitHub commit metadata; source/commit hyperlinks; browser-local SHA-256 predecessor-linked event trail with JSON export. No GitHub write token, remote ledger writes, or execution of fetched source code.
 
 Run: `npm install && npm run dev`. Build: `npm run build && npm run preview`. Edit `SOURCES` in `src/App.jsx` to configure repositories.
+Source metadata refreshes on startup, on demand, and every five minutes while the page remains open.
