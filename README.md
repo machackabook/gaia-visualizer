@@ -11,10 +11,10 @@ Operating sits in the middle. Team Enhance hops one repo per run. Equalizer form
 - Language: JavaScript
 - Numeral: `137451921129154222`
 - Team: Enhance / Continuity Engine / Hamiltonian pipe / sSoS Operating
-- Stage: **1652** — 2026-12-25T17:12Z (Hold hamiltonian parametric vertex traversal free of minor. Kernel held from connecting chat paste of update(t). Session paste remains four-case. Numeral locked. Cascade.yml left intact. Parallel with hamiltonian-incursion and mesh siblings.)
+- Stage: **1653** — 2026-12-25T18:09Z (Adaptive metrics surface further expansion. Kernel held from connecting chat paste of update(t). Session paste remains four-case. Numeral locked. Cascade.yml left intact. Parallel with hamiltonian-incursion and mesh siblings.)
 - Compounding tier: **T5 / 99%**
-- This hop: STAGE-1652 hold hamiltonian parametric mapping with x/z free of minor and y lift free of minor/phi. Session paste remains strictly four-case. Kernel held from connecting paste. Prior living optimizations intact and continued. cascade.yml left intact. Next stages compiled. No secrets written. No device rooted.
-- Prior local: hop 1651. Honored.
+- This hop: STAGE-1653 adaptive metrics surface further expansion (GPU threshold, instance band, energy freeze, finite guards). Session paste remains strictly four-case. Kernel held from connecting paste. Prior living optimizations intact and continued. cascade.yml left intact. Next stages compiled. No secrets written. No device rooted.
+- Prior local: hop 1652. Honored.
 - Mesh prior: hamiltonian-incursion. Honored. Parallel: mesh siblings.
 - Next in operator waterfall: continuity-engine-ssos
 - Cascade: `.github/workflows/cascade.yml` left intact (cron `53 * * * *`, `contents: read`, lint-docs requires README, SECURITY.md, stamp, numeral, no obvious secret files). Integrity re-confirmed this hop.
@@ -52,17 +52,17 @@ Declared operator rotation. One repo, then stop.
 3. The-Hive — hop parallel. Honored.
 4. continuity-ledger-cycle — STAGE-1395. Honored.
 5. hamiltonian-incursion — hop parallel. Honored.
-6. gaia-visualizer — **1652 this hop**
+6. gaia-visualizer — **1653 this hop**
 7. living-bibliography-continuity-engine — hop 1283 closed. Honored. Not re-touched.
 8. The-New-S.O.S — STAGE-63. Honored.
 
-## Waterfall receipt (hop 1652)
+## Waterfall receipt (hop 1653)
 
-- utc: 2026-12-25T17:12Z
-- cdt: 2026-12-25 11:12 CST
-- prior local: hop 1651. Honored.
+- utc: 2026-12-25T18:09Z
+- cdt: 2026-12-25 12:09 CST
+- prior local: hop 1652. Honored.
 - mesh prior: hamiltonian-incursion. Honored. Parallel mesh siblings.
-- this hop: STAGE-1652 hold hamiltonian parametric vertex traversal free of minor. Session paste four-case intact. Kernel held. cascade.yml left intact. Next stages compiled.
+- this hop: STAGE-1653 adaptive metrics surface further expansion. Session paste four-case intact. Kernel held. cascade.yml left intact. Next stages compiled.
 - cascade: `.github/workflows/cascade.yml` left intact
 - cloud index mention only: CONTINUUM-ENCLAVE-137451921129154222 (id 1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU); no binaries uploaded
 - next: continuity-engine-ssos
