@@ -11,10 +11,10 @@ Operating sits in the middle. Team Enhance hops one repo per run. Equalizer form
 - Language: JavaScript
 - Numeral: `137451921129154222`
 - Team: Enhance / Continuity Engine / Hamiltonian pipe / sSoS Operating
-- Stage: **1658** — 2026-12-25T19:13Z (Hold final lerp(new THREE.Vector3(x, y, z), 0.05) session alloc alpha literal unread by gravityPull/toroidalWeave. Kernel held from connecting chat paste of update(t). Session paste remains four-case. Numeral locked. Cascade.yml left intact. Parallel with hamiltonian-incursion and mesh siblings.)
+- Stage: **1659** — 2026-12-25T19:15Z (Hold uniforms write order uTime then uGravity; sources t and state.gravityPull. Kernel held from connecting chat paste of update(t). Session paste remains four-case. Numeral locked. Cascade.yml left intact. Parallel with hamiltonian-incursion and mesh siblings.)
 - Compounding tier: **T5 / 99%**
-- This hop: STAGE-1658 hold final lerp alloc alpha literal 0.05 unread by gravityPull/toroidalWeave. Session paste remains strictly four-case. Kernel held from connecting paste. Prior living optimizations intact and continued. cascade.yml left intact. Next stages compiled. No secrets written. No device rooted.
-- Prior local: hop 1657. Honored.
+- This hop: STAGE-1659 hold uniforms write order uTime then uGravity; sources t and state.gravityPull. Session paste remains strictly four-case. Kernel held from connecting paste. Prior living optimizations intact and continued. cascade.yml left intact. Next stages compiled. No secrets written. No device rooted.
+- Prior local: hop 1658. Honored.
 - Mesh prior: hamiltonian-incursion. Honored. Parallel: mesh siblings.
 - Next in operator waterfall: continuity-engine-ssos
 - Cascade: `.github/workflows/cascade.yml` left intact (cron `53 * * * *`, `contents: read`, lint-docs requires README, SECURITY.md, stamp, numeral, no obvious secret files). Integrity re-confirmed this hop.
@@ -52,17 +52,17 @@ Declared operator rotation. One repo, then stop.
 3. The-Hive — hop parallel. Honored.
 4. continuity-ledger-cycle — STAGE-1395. Honored.
 5. hamiltonian-incursion — hop parallel. Honored.
-6. gaia-visualizer — **1658 this hop**
+6. gaia-visualizer — **1659 this hop**
 7. living-bibliography-continuity-engine — hop 1283 closed. Honored. Not re-touched.
 8. The-New-S.O.S — STAGE-63. Honored.
 
-## Waterfall receipt (hop 1658)
+## Waterfall receipt (hop 1659)
 
-- utc: 2026-12-25T19:13Z
-- cdt: 2026-12-25 13:13 CST
-- prior local: hop 1657. Honored.
+- utc: 2026-12-25T19:15Z
+- cdt: 2026-12-25 13:15 CST
+- prior local: hop 1658. Honored.
 - mesh prior: hamiltonian-incursion. Honored. Parallel mesh siblings.
-- this hop: STAGE-1658 hold final lerp alloc alpha literal 0.05 unread by gravityPull/toroidalWeave. Session paste four-case intact. Kernel held. cascade.yml left intact. Next stages compiled.
+- this hop: STAGE-1659 hold uniforms write order uTime then uGravity; sources t and state.gravityPull. Session paste four-case intact. Kernel held. cascade.yml left intact. Next stages compiled.
 - cascade: `.github/workflows/cascade.yml` left intact
 - cloud index mention only: CONTINUUM-ENCLAVE-137451921129154222 (id 1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU); no binaries uploaded
 - next: continuity-engine-ssos
