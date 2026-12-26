@@ -1,10 +1,10 @@
 {
-  "stage": 1658,
+  "stage": 1659,
   "sessionHash": "beec41f1",
   "livingHash": "7cd81012",
   "geometries": ["infinity", "hamiltonian", "triangular", "torus"],
   "paste": "2026-12-25",
-  "next": [1659, 1660, 1661],
+  "next": [1660, 1661, 1662],
   "engramFolder": "CRYPTIC-HEARTBEAT-NEXUS-ROOT",
-  "note": "Session switch sole four-case dispatcher. Stage 1658 holds final lerp(new THREE.Vector3(x, y, z), 0.05) session alloc alpha literal unread by gravityPull/toroidalWeave. Prior holds preserved. Paste not rewritten. Connecting chat 2026-12-25."
+  "note": "Session switch sole four-case dispatcher. Stage 1659 holds uniforms write order uTime then uGravity; sources t and state.gravityPull. Prior holds preserved. Paste not rewritten. Connecting chat 2026-12-25."
 }
