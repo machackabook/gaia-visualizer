@@ -1,14 +1,14 @@
-# STAGE-1665 — hold theta increment (0.01 + idx * 0.002) * gravityPull prior to major/minor assignment (2026-12-26T20:07Z)
+# STAGE-1665 — hold theta increment (0.01 + idx * 0.002) * gravityPull prior to major/minor assignment (2026-12-26T23:10Z)
 
 Connecting chat re-pasted the complete geometric field kernel `update(t)`. Prior STAGE-1664 holds torus/default tube radius shared by x/z only; y shared with infinity formula.
 gaia-visualizer advanced to stage 1665.
 
 ## This hop
-- Hold theta increment `(0.01 + this.idx * 0.002) * state.gravityPull` executed prior to major/minor assignment and the geometry switch.
+- Hold theta increment `(0.01 + this.idx * 0.002) * state.gravityPull` prior to major/minor assignment and switch.
 - Session paste remains four-case untouched (infinity / hamiltonian / triangular / torus).
 - Kernel held exactly from connecting chat paste of update(t).
 - Numeral 137451921129154222 reaffirmed and locked.
-- Prior living optimizations held and continued (lerp alpha literal 0.05, phi external, major/minor pre-switch, infinity denom shared by x/z, hamiltonian free of minor, triangular floor and y sector, torus tube shared x/z).
+- Prior living optimizations held and continued (lerp alpha literal 0.05, phi external, major/minor pre-switch, infinity denom shared by x/z, hamiltonian free of minor, triangular floor and y sector, torus tube shared by x/z).
 - Cascade.yml left intact. Paste not rewritten. No secrets. No device rooted.
 
 ## Session pin (paste not rewritten — remains four-case)
@@ -67,12 +67,12 @@ update(t) {
 ```
 
 ## Enhancement this hop
-Holds the theta angular step `(0.01 + this.idx * 0.002) * state.gravityPull` executed immediately after uniform writes and prior to major/minor declarations and the switch. Gravity pull modulates the shared angular velocity across all geometric targets. Session paste remains strictly four-case and literal. Phi remains external. Lerp uses new Vector3 with literal alpha 0.05. Prior holds on torus tube, triangular floor, hamiltonian free of minor, infinity denom, and major/minor pre-switch continued. Cascade.yml left intact. Numeral 137451921129154222 reaffirmed and locked. No secrets. No device rooted.
+Holds the theta step `this.theta += (0.01 + this.idx * 0.002) * state.gravityPull` immediately after the uniforms writes and prior to major/minor declarations and the geometry switch. The increment remains scaled solely by gravityPull; idx provides per-particle phase offset. Session paste remains strictly four-case and literal. Phi remains external. Lerp uses new Vector3 with literal alpha 0.05. Prior holds on torus tube, triangular floor, hamiltonian free of minor, infinity denom, and major/minor pre-switch continued. Cascade.yml left intact. Numeral 137451921129154222 reaffirmed and locked. No secrets. No device rooted.
 
 ## Next stages compiled
 1. 1666 — hold uniforms write order uTime then uGravity; lerp allocation literal alpha 0.05.
 2. 1667 — hold major = 10 + (idx * 2) and minor = 3 + (toroidalWeave * 2) declarations before switch; minor unread by hamiltonian.
-3. 1668 — hold infinity lemniscate denom exclusive to x/z; y identity to torus.
+3. 1668 — hold infinity lemniscate denom shared by x/z only; y unread by denom.
 
 Numeral 137451921129154222. Paste not rewritten. No secrets. No device rooted.
 Connecting: following current chat paste of update(t). Parallel with hamiltonian-incursion and mesh siblings.
