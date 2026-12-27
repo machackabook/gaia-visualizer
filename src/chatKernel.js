@@ -1,15 +1,9 @@
 /**
- * Living chat-kernel contract — Stage 1015.
- * Session paste 2026-11-02 reconfirmed four base cases (infinity|hamiltonian|triangular|torus).
- * Stage 314 extras (klein, hopf, figure8, trefoil, mobius) remain in the living switch only.
- * Stage 1015: hold theta step (0.01 + idx * 0.002) * gravityPull before major/minor.
- * Stage 1014: hold lerp new Vector3 allocation with literal alpha 0.05.
- * Stage 1013: torus/default tube (major + minor * cos(phi)) on x/z only; y shared with infinity.
- * Stage 1012: triangular tAngle floor (2π/3) and y lane (idx % 3 - 1) * major * 0.5.
- * Stage 1011: hamiltonian y lift unread by minor/phi (y = hScale * sin(theta*3) + sin(t)*2).
- * Stage 1010: infinity denom shared by x/z only (1 + sin(theta)^2); y unread by denom.
- * Stage 1009: major/minor declarations held before switch; major = 10 + (idx * 2), minor = 3 + (toroidalWeave * 2).
- * Stage 1008: phi held as external binding (referenced, never assigned inside update(t)) from connecting chat paste.
+ * Living chat-kernel contract — Stage 1674.
+ * Session paste reconfirmed four base cases (infinity|hamiltonian|triangular|torus).
+ * Stage 1674: mesh sibling pin reinforcement; cascade integrity hold.
+ * Stage 1673: hold major/minor pre-switch assignment; lerp alpha 0.05 session allocation.
+ * Prior stages hold theta step, uniforms, infinity denom shared by x/z, hamiltonian y lift unread, etc.
  * GPU/TF auto path remains count > 1024. instanceOffset band 4096–16384.
  */
 
@@ -35,7 +29,7 @@ export {
   CHAT_KERNEL_ENGRAM_FOLDER,
 } from './chatKernelNext.js';
 
-export const STAGE = 1015;
+export const STAGE = 1674;
 export const CHAT_KERNEL_LERP = 0.05;
 export const CHAT_KERNEL_THETA_BASE = 0.01;
 export const CHAT_KERNEL_THETA_IDX = 0.002;
