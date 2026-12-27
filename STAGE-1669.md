@@ -1,14 +1,14 @@
-# STAGE-1669 — hold hamiltonian parametric free of minor/phi with y lift sin(t)*2 (2026-12-27T04:10Z)
+# STAGE-1669 — hold hamiltonian parametric free of minor/phi with y lift sin(t)*2 (2026-12-27T19:07Z)
 
 Connecting chat re-pasted the complete geometric field kernel `update(t)`. Prior STAGE-1668 holds infinity lemniscate denom exclusive to x/z; y identity to torus.
 gaia-visualizer advanced to stage 1669.
 
 ## This hop
-- Hold hamiltonian case: Parametric mapping favoring vertex traversal over a spherical grid; free of minor and phi; y = hScale * Math.sin(this.theta * 3) + (Math.sin(t) * 2) with lift free of hScale/minor on the additive.
+- Hold hamiltonian case: parametric mapping favoring vertex traversal over a spherical grid; hScale = major; x/z free of minor and phi; y = hScale * Math.sin(this.theta * 3) + (Math.sin(t) * 2).
 - Session paste remains four-case untouched (infinity / hamiltonian / triangular / torus).
 - Kernel held exactly from connecting chat paste of update(t).
 - Numeral 137451921129154222 reaffirmed and locked.
-- Prior living optimizations held and continued (theta step, phi external, major/minor pre-switch, lerp alpha, infinity denom, triangular floor, torus tube).
+- Prior living optimizations held and continued (theta step, phi external, major/minor pre-switch, lerp alpha, infinity lemniscate, triangular floor, torus tube).
 - Cascade.yml left intact. Paste not rewritten. No secrets. No device rooted.
 
 ## Session pin (paste not rewritten — remains four-case)
@@ -67,12 +67,12 @@ update(t) {
 ```
 
 ## Enhancement this hop
-Holds the hamiltonian parametric mapping free of minor and phi, with the y lift using sin(t)*2 additive free of hScale or minor. Session paste remains strictly four-case and literal. Phi remains external. Prior holds continued. Cascade.yml left intact. Numeral 137451921129154222 reaffirmed and locked. No secrets. No device rooted.
+Holds the hamiltonian parametric mapping free of minor and phi on x/z; y carries the sin(t)*2 lift. Session paste remains strictly four-case and literal. Phi remains external. Prior holds continued. Cascade.yml left intact. Numeral 137451921129154222 reaffirmed and locked. No secrets. No device rooted.
 
 ## Next stages compiled
 1. 1670 — hold triangular modulo floor to 2π/3; y sector free of theta*5 ripple.
 2. 1671 — hold torus/default tube radius shared by x/z only; y shared with infinity formula.
-3. 1672 — hold uniforms write order uTime then uGravity; theta step scaled by gravityPull.
+3. 1672 — hold lerp alpha 0.05 smooth interpolation to target geometry.
 
 Numeral 137451921129154222. Paste not rewritten. No secrets. No device rooted.
 Connecting: following current chat paste of update(t). Parallel with hamiltonian-incursion and mesh siblings.
