@@ -28,7 +28,7 @@ export class GaiaNode {
   }
 
   /**
-   * Chat kernel reference (living update(t) contract, stage 1645):
+   * Chat kernel reference (living update(t) contract, stage 1668):
    *   uniforms uTime / uGravity / optional uWeave / optional uBlend / optional uPhi / optional uEnergy
    *   theta += (0.01 + idx * 0.002) * gravityPull
    *   evaluate targetState.geometry (infinity | hamiltonian | triangular | torus)
@@ -36,10 +36,11 @@ export class GaiaNode {
    *   phi   += 0.007 * toroidalWeave
    *   applyChatKernelFrame is the four-case living frame (uniforms + step + target + energy)
    *   klein / hopf / figure8 / trefoil / full 31-manifold on evaluateGeometry
-   *   mesh.position.lerp(target, alpha) — chatKernelLerpAlpha(pull, baseLerp)
+   *   mesh.position.lerp(target, alpha) — chatKernelLerpAlpha(pull, baseLerp) with base 0.05 held
    *   freeze skip when energy < 0.12
    *   never allocate inside the loop
    *   finite guards held on extras path (performance audit cycle)
+   *   STAGE-1668 holds literal 0.05 lerp; next 1669-1671 target case internals
    */
   update(t, state, targetState) {
     const pull = Number.isFinite(state?.gravityPull) ? state.gravityPull : 1;
