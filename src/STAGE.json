@@ -1,10 +1,10 @@
 {
-  "stage": 1668,
+  "stage": 1678,
   "sessionHash": "beec41f1",
   "livingHash": "7cd81012",
   "geometries": ["infinity", "hamiltonian", "triangular", "torus"],
-  "paste": "2026-12-26",
-  "next": [1669, 1670, 1671],
+  "paste": "2026-12-28",
+  "next": [1679, 1680, 1681],
   "engramFolder": "CRYPTIC-HEARTBEAT-NEXUS-ROOT",
-  "note": "Session switch sole four-case dispatcher. Stage 1668 holds mesh.position.lerp(..., 0.05) literal alpha. Prior holds preserved (uniforms order, theta step, major/minor before switch, torus tube). Paste not rewritten. Connecting chat 2026-12-26."
+  "note": "Session switch sole four-case dispatcher. Stage 1678 holds triangular floor snap to 2π/3 (tAngle) with minor theta*5 modulation on x/z; y sector free of theta*5. Prior holds preserved (uniforms order, theta step, major/minor before switch, torus tube, hamiltonian y lift, infinity denom). Paste not rewritten. Connecting chat 2026-12-28."
 }
