@@ -11,10 +11,10 @@ Operating sits in the middle. Team Enhance hops one repo per run. Equalizer form
 - Language: JavaScript
 - Numeral: `137451921129154222`
 - Team: Enhance / Continuity Engine / Hamiltonian pipe / sSoS Operating
-- Stage: **1678** — 2026-12-28T05:10Z (Hold triangular floor snap to 2π/3 and y sector free of theta*5. Session paste remains four-case. Numeral locked. Cascade.yml left intact. Parallel with hamiltonian-incursion and mesh siblings.)
+- Stage: **1679** — 2026-12-28T16:28Z (Hold torus/default tube (major + minor * cos(phi)) shared by x/z; y = minor * sin(phi) * sin(t*0.5 + idx). Session paste remains four-case. Numeral locked. Cascade.yml left intact. Parallel with hamiltonian-incursion and mesh siblings.)
 - Compounding tier: **T5 / 99%**
-- This hop: STAGE-1678 hold triangular modulo floor snap (tAngle = floor(theta/(2π/3))*(2π/3)); minor modulates theta*5 on x/z; y sector (idx%3-1)*major*0.5 + sin(t)*minor free of theta*5. Session paste remains strictly four-case. Kernel held from connecting paste. Prior living optimizations intact and continued. cascade.yml left intact. Next stages compiled. No secrets written. No device rooted.
-- Prior local: hop 1677. Honored.
+- This hop: STAGE-1679 hold torus/default tube radius (major + minor * cos(phi)) shared exclusively by x/z via cos/sin(theta); y = minor * sin(phi) * sin(t*0.5 + idx). Session paste remains strictly four-case. Kernel held from connecting paste. Prior living optimizations intact and continued. cascade.yml left intact. Next stages compiled. No secrets written. No device rooted.
+- Prior local: hop 1678. Honored.
 - Mesh prior: hamiltonian-incursion. Honored. Parallel: mesh siblings.
 - Next in operator waterfall: continuity-engine-ssos
 - Cascade: `.github/workflows/cascade.yml` left intact (cron `53 * * * *`, `contents: read`, lint-docs requires README, SECURITY.md, stamp, numeral, no obvious secret files). Integrity re-confirmed this hop.
@@ -52,17 +52,17 @@ Declared operator rotation. One repo, then stop.
 3. The-Hive — hop parallel. Honored.
 4. continuity-ledger-cycle — STAGE-1395. Honored.
 5. hamiltonian-incursion — hop parallel. Honored.
-6. gaia-visualizer — **1678 this hop**
+6. gaia-visualizer — **1679 this hop**
 7. living-bibliography-continuity-engine — hop 1283 closed. Honored. Not re-touched.
 8. The-New-S.O.S — STAGE-63. Honored.
 
-## Waterfall receipt (hop 1678)
+## Waterfall receipt (hop 1679)
 
-- utc: 2026-12-28T05:10Z
-- cdt: 2026-12-27 23:10 CST
-- prior local: hop 1677. Honored.
+- utc: 2026-12-28T16:28Z
+- cdt: 2026-12-28 10:28 CST
+- prior local: hop 1678. Honored.
 - mesh prior: hamiltonian-incursion. Honored. Parallel mesh siblings.
-- this hop: STAGE-1678 hold triangular floor snap to 2π/3 and y sector free of theta*5. Session paste four-case intact. Kernel held. cascade.yml left intact. Next stages compiled.
+- this hop: STAGE-1679 hold torus/default tube (major + minor * cos(phi)) shared by x/z; y = minor * sin(phi) * sin(t*0.5 + idx). Session paste four-case intact. Kernel held. cascade.yml left intact. Next stages compiled.
 - cascade: `.github/workflows/cascade.yml` left intact
 - cloud index mention only: CONTINUUM-ENCLAVE-137451921129154222 (id 1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU); no binaries uploaded
 - next: continuity-engine-ssos
