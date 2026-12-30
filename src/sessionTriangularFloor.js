@@ -1,7 +1,7 @@
-/** Stage 1703 — env-check tree-gate or particle field metrics. Prior parallel holds remain. Document only. Do not rewrite the paste. No secrets. */
-export const TRIANGULAR_FLOOR_STAGE = 1703;
+/** Stage 1705 — sequential case holds or living optimization catalog advance. Prior parallel holds remain. Document only. Do not rewrite the paste. No secrets. */
+export const TRIANGULAR_FLOOR_STAGE = 1705;
 export const TRIANGULAR_FLOOR_SESSION_HASH = 'beec41f1';
-export const TRIANGULAR_FLOOR_LIVING_HASH = '7cd81012';
+export const TRIANGULAR_FLOOR_LIVING_HASH = '8de92123';
 export const TRIANGULAR_FLOOR_SECTORS = 3;
 export const TRIANGULAR_FLOOR_EXTRAS = ['klein', 'hopf', 'figure8', 'trefoil', 'mobius'];
 
@@ -137,6 +137,6 @@ export function noteSessionTriangularFloor(source) {
     pasteRewritten: false,
     secrets: false,
     ok: floorSnap && usesTAngle && snapHolds && yFreeOfTheta5 && invented.length === 0 && lerpAlphaLiteral && uniformsOrder && thetaStep && thetaBeforeMajor && sessionAlloc && infinityDenomShared && hamiltonianLiftFree && torusTube && phiExternal && fullKernel && majorMinorBeforeSwitch && soleFourCase,
-    note: 'Full geometric field kernel held from current connecting chat paste of update(t). Stage advanced to 1703. Env-check tree-gate and particle field metrics held. Session paste remains untouched. Paste not rewritten.',
+    note: 'Full geometric field kernel held from current connecting chat paste of update(t). Stage advanced to 1705. Sequential case holds and living optimization catalog advanced. Session paste remains untouched. Paste not rewritten.',
   };
 }
