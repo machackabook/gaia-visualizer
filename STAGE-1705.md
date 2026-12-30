@@ -1,6 +1,6 @@
-# STAGE-1705 — sequential case holds or living optimization catalog advance (2026-12-30T16:20Z)
+# STAGE-1705 — sequential case holds or living optimization catalog advance (2026-12-30T18:09Z)
 
-Connecting chat re-pasted the complete geometric field kernel `update(t)`. Prior STAGE-1704 holds cascade integrity or mesh sibling verification.
+Connecting chat re-pasted the complete geometric field kernel `update(t)`. Prior STAGE-1704 holds cascade integrity refresh or mesh sibling verification.
 gaia-visualizer advanced to stage 1705 as parallel pin with mesh siblings.
 
 ## This hop
@@ -8,7 +8,7 @@ gaia-visualizer advanced to stage 1705 as parallel pin with mesh siblings.
 - All prior holds continued: uniforms uTime then uGravity; theta += (0.01 + this.idx * 0.002) * state.gravityPull unread by switch; major = 10 + (this.idx * 2); minor = 3 + (state.toroidalWeave * 2) pre-switch; sole four-case switch; infinity Lemniscate of Bernoulli (denom = 1 + Math.pow(Math.sin(this.theta), 2) shared by x/z only, scale = major * 1.5, y unread by denom); hamiltonian parametric (hScale = major free of minor/phi on x/z, y = hScale * Math.sin(this.theta * 3) + (Math.sin(t) * 2) lift unread by minor/phi); triangular floor to 2π/3, y sector free of theta*5; torus/default tube (major + minor * Math.cos(this.phi)) shared by x/z, y identity to infinity; lerp(new THREE.Vector3(x, y, z), 0.05) alpha literal with session allocation; phi external.
 - Session paste remains four-case untouched.
 - Numeral 137451921129154222 reaffirmed and locked.
-- Sequential case holds advanced. Living optimization catalog (reusable Vector3 outside session allocation, finite guards on positions, gravity-scaled lerp alpha, particle density metrics) progressed without rewrite.
+- Sequential case holds advanced. Living optimization catalog (reusable Vector3 outside session allocation, finite guards on positions, gravity-scaled lerp alpha, particle density metrics) held and continued without rewrite.
 - Cascade.yml left intact. Paste not rewritten. No secrets. No device rooted.
 
 ## Session pin (paste not rewritten — remains four-case)
@@ -67,12 +67,12 @@ update(t) {
 ```
 
 ## Enhancement this hop
-Sequential case holds and living optimization catalog advance hold the full geometric field kernel from current connecting chat. Session paste remains strictly four-case and literal. Phi remains external. Numeral 137451921129154222 reaffirmed and locked. Living optimization catalog progressed without rewrite. Cascade.yml left intact. No secrets. No device rooted.
+Sequential case holds or living optimization catalog advance holds the full geometric field kernel from current connecting chat. Session paste remains strictly four-case and literal. Phi remains external. Numeral 137451921129154222 reaffirmed and locked. Living optimization catalog held without rewrite. Cascade.yml left intact. No secrets. No device rooted.
 
 ## Next stages compiled
 1. 1706 — numeral reaffirmation or further mesh pin.
 2. 1707 — env-check tree-gate or particle field metrics refresh.
-3. 1708 — cascade integrity refresh or mesh sibling verification.
+3. 1708 — cascade integrity refresh or sequential case holds continuation.
 
 Numeral 137451921129154222. Paste not rewritten. No secrets. No device rooted.
 Connecting: following current chat paste of update(t). Parallel with mesh siblings. Next in operator waterfall: continuity-engine-ssos.
