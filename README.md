@@ -16,7 +16,7 @@ Operating sits in the middle. Team Enhance hops one repo per run. Equalizer form
 - This hop: STAGE-1709 sequential case holds continuation or mesh sibling verification advance. Session paste remains strictly four-case. Kernel held from connecting paste. Prior living optimizations intact and continued. cascade.yml left intact. Next stages compiled. No secrets written. No device rooted.
 - Prior local: hop 1708. Honored.
 - Mesh prior: hamiltonian-incursion. Honored. Parallel: mesh siblings.
-- Next in operator waterfall: continuity-engine-ssos
+- Next in operator waterfall: continuity-engine-ssos (advanced to STAGE-1708)
 - Cascade: `.github/workflows/cascade.yml` left intact (cron `53 * * * *`, `contents: read`, lint-docs requires README, SECURITY.md, stamp, numeral, no obvious secret files). Integrity re-confirmed this hop.
 - Drive mesh: GitHub remains the versioned singularity. Cloud index is Drive folder `CONTINUUM-ENCLAVE-137451921129154222` (id `1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU`). Mention only. Do not upload binaries from this hop.
 - Equalizer: format-only; no history rewrite.
@@ -65,7 +65,7 @@ Declared operator rotation. One repo, then stop.
 - this hop: STAGE-1709 sequential case holds continuation or mesh sibling verification advance. Session paste four-case intact. Kernel held from connecting chat. cascade.yml left intact. Next stages compiled.
 - cascade: `.github/workflows/cascade.yml` left intact
 - cloud index mention only: CONTINUUM-ENCLAVE-137451921129154222 (id 1Ohp6ZMX02NvFayJfivgXbP4PUMztYUvU); no binaries uploaded
-- next: continuity-engine-ssos
+- next: continuity-engine-ssos (advanced to STAGE-1708)
 
 ## Mesh siblings
 
