@@ -1,7 +1,7 @@
-/** Stage 1340 — env-check pure presence. Document only. Do not rewrite the paste. No secrets. */
-export const ENV_CHECK_STAGE = 1340;
+/** Stage 1723 — env-check pure presence tree-gate refresh. Document only. Do not rewrite the paste. No secrets. */
+export const ENV_CHECK_STAGE = 1723;
 export const ENV_CHECK_SESSION_HASH = 'beec41f1';
-export const ENV_CHECK_LIVING_HASH = '7cd81012';
+export const ENV_CHECK_LIVING_HASH = '8de92123';
 
 const PINNED_PASTE = `update(t) {
     this.material.uniforms.uTime.value = t;
@@ -68,6 +68,6 @@ export function noteSessionEnvCheck(source) {
     pasteRewritten: false,
     secrets: false,
     ok: hasKernel,
-    note: 'Env-check held as pure presence tree-gate of README/numeral. Full kernel pinned. Paste not rewritten.',
+    note: 'Env-check held as pure presence tree-gate of README/numeral. Full kernel pinned. Stage 1723. Paste not rewritten.',
   };
 }
