@@ -1,6 +1,8 @@
 /**
- * Living chat-kernel contract — Stage 1717.
+ * Living chat-kernel contract — Stage 1719.
  * Session paste reconfirmed four base cases (infinity|hamiltonian|triangular|torus).
+ * Stage 1719: sequential case holds continuation or mesh sibling verification; full kernel held from connecting chat.
+ * Stage 1718: further living optimization catalog advance or cascade integrity pin; full kernel held from connecting chat.
  * Stage 1717: numeral reaffirmation or env-check tree-gate refresh; full kernel held from connecting chat.
  * Stage 1716: sequential case holds continuation or mesh sibling verification; full kernel held from connecting chat.
  * Stage 1715: further living optimization catalog advance or cascade integrity pin.
@@ -32,7 +34,7 @@ export {
   CHAT_KERNEL_ENGRAM_FOLDER,
 } from './chatKernelNext.js';
 
-export const STAGE = 1717;
+export const STAGE = 1719;
 export const CHAT_KERNEL_LERP = 0.05;
 export const CHAT_KERNEL_THETA_BASE = 0.01;
 export const CHAT_KERNEL_THETA_IDX = 0.002;
