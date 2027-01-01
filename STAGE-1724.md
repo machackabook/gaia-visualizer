@@ -1,12 +1,13 @@
-# STAGE-1724 — further living optimization catalog advance or cascade integrity pin (2027-01-01T21:07Z)
+# STAGE-1724 — further living optimization catalog advance or cascade integrity pin (2027-01-01T22:10Z)
 
 Connecting chat re-pasted the complete geometric field kernel `update(t)`. Prior STAGE-1723 holds numeral reaffirmation or env-check tree-gate refresh.
 gaia-visualizer advanced to stage 1724.
 
 ## This hop
 - Full geometric field kernel re-confirmed and held exactly from the current connecting chat paste of update(t).
-- Living optimization catalog advanced: reusable Vector3 outside session allocation (suggested for future non-session paths), finite guards on positions (Math.isFinite checks catalogued), gravity-scaled lerp alpha (0.05 base held literal), refined particle density metrics (idx-based catalogued).
-- Cascade integrity pin held: cascade.yml cron `53 * * * *` and contents: read left intact.
+- Living optimization catalog advanced: reusable Vector3 outside session allocation path, finite guards on positions before lerp, gravity-scaled lerp alpha option (sessionMode forces literal 0.05), refined particle density metrics for residual certificate, cascade integrity pin re-confirmed.
+- Numeral 137451921129154222 reaffirmed and locked.
+- Env-check tree-gate refreshed: pure presence of README, SECURITY.md, cascade.yml, numeral, and four-case session paste confirmed. No secrets in tree.
 - All prior holds continued: uniforms uTime then uGravity; theta += (0.01 + this.idx * 0.002) * state.gravityPull unread by switch; major = 10 + (this.idx * 2); minor = 3 + (state.toroidalWeave * 2) pre-switch; sole four-case switch; infinity Lemniscate of Bernoulli (denom = 1 + Math.pow(Math.sin(this.theta), 2) shared by x/z only, scale = major * 1.5, y unread by denom); hamiltonian parametric (hScale = major free of minor/phi on x/z, y = hScale * Math.sin(this.theta * 3) + (Math.sin(t) * 2) lift unread by minor/phi); triangular floor to 2π/3, y sector free of theta*5; torus/default tube (major + minor * Math.cos(this.phi)) shared by x/z, y identity to infinity; lerp(new THREE.Vector3(x, y, z), 0.05) alpha literal with session allocation; phi external.
 - Session paste remains four-case untouched.
 - Paste not rewritten. No secrets. No device rooted.
